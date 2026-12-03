@@ -2,6 +2,7 @@
     "mapId": "flotilla",
     "displayName": "Flotilla Spaceport",
     "type": "station",
+    "attribution": "Dennisz125",
     "grids": [
         {
             "gridId": "0",

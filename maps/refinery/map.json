@@ -2,6 +2,7 @@
     "mapId": "refinery",
     "displayName": "Refinery Starport",
     "type": "station",
+    "attribution": "OrangeJuiceGoose",
     "grids": [
         {
             "gridId": "0",

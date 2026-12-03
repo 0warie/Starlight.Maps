@@ -2,6 +2,7 @@
     "mapId": "serpentcrest",
     "displayName": "Serpentcrest",
     "type": "station",
+    "attribution": "TytosB",
     "grids": [
         {
             "gridId": "0",

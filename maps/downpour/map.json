@@ -2,6 +2,7 @@
     "mapId": "downpour",
     "displayName": "Downpour Station",
     "type": "station",
+    "attribution": "Makeshiftt",
     "grids": [
         {
             "gridId": "0",
